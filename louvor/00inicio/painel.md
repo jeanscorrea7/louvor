@@ -1,1 +1,1 @@
-Painel
+Painel de Controle
